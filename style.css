@@ -448,3 +448,23 @@ body::before {
 @media (prefers-color-scheme: dark) {
   #about, #projects, #mission, #contact, .legal { background: rgb(26 22 18 / var(--glass)); }
 }
+
+/* ---------- 18. Legibility and hero update ---------- */
+:root { --font-script: 'Dancing Script', 'Segoe Script', 'Brush Script MT', cursive; }
+
+header > a { font-weight: 700; font-size: 1.9rem; }
+
+.hero h1 { max-width: 20ch; font-size: clamp(2rem, 5.5vw, 3.6rem); }
+.hero::after { content: "Co-living with character"; font-weight: 700; }
+
+#mission p {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+  line-height: 1.4;
+  max-width: 32ch;
+}
+
+@media (max-width: 700px) {
+  header > a { font-size: 1.6rem; }
+}
